@@ -1,0 +1,58 @@
+{
+  "gpu_cuda_verified": true,
+  "dino_features_verified": true,
+  "qwen_generation_executed": true,
+  "A_generation_executed": false,
+  "heavy_model_downloads": false,
+  "training_started": false,
+  "environment": {
+    "python": "3.12.3",
+    "packages": {
+      "numpy": "2.5.4",
+      "Pillow": "12.3.0",
+      "scikit-learn": "1.9.1",
+      "torch": "2.8.0+cu129",
+      "torchvision": "0.23.0+cu129",
+      "transformers": "4.57.1",
+      "pyarrow": "23.0.1"
+    }
+  },
+  "gpu_name": "NVIDIA A40",
+  "gpu_total_memory_bytes": 47699722240,
+  "torch_version": "2.8.0+cu129",
+  "cuda_version": "12.9",
+  "dino_feature_shape": [
+    1,
+    768
+  ],
+  "dino_checkpoint_sha256": "575f0efc4838938314afa09897a62ed2b87919928b5edcd133abb907328995eb",
+  "qwen_valid_targets": 2,
+  "qwen": {
+    "intended_model": "Qwen/Qwen3-VL-4B-Instruct",
+    "local_model_path": "/workspace/models/Qwen3-VL-4B-Instruct",
+    "reference_hf_revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+    "config_sha256": "edac7703329133edfc53e46ac0081835144c99d7eebf28b71c732694d435224d",
+    "parameters": 4437815808,
+    "min_pixels": 65536,
+    "max_pixels": 262144,
+    "device": "cuda",
+    "decoding": "greedy",
+    "max_new_tokens": 1024,
+    "snapshot_directory_name": "Qwen3-VL-4B-Instruct",
+    "weight_files": [
+      {
+        "name": "model-00001-of-00002.safetensors",
+        "bytes": 4967229296
+      },
+      {
+        "name": "model-00002-of-00002.safetensors",
+        "bytes": 3908490048
+      }
+    ]
+  },
+  "cuda_peak_allocated_bytes": 9478544896,
+  "elapsed_seconds": 40.96960716100148,
+  "status": "error",
+  "scope": "One train-side full face / three targets; no fitting. Strict validation catches one invalid abstention. Not a performance estimate.",
+  "supersedes": "Initial v1 probe allowed not_assessable+score0; that permissive validation is superseded by v2. Original responses retained under runs."
+}

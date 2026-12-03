@@ -1,0 +1,24 @@
+{
+  "status": "ok",
+  "gpu_cuda_verified": true,
+  "gpu_name": "NVIDIA A40",
+  "gpu_total_memory_bytes": 47699722240,
+  "torch_version": "2.8.0+cu129",
+  "cuda_version": "12.9",
+  "cuda_peak_allocated_bytes": 12451840,
+  "elapsed_seconds": 2.7234264859944233,
+  "dino_features_verified": false,
+  "qwen_generation_executed": false,
+  "heavy_model_downloads": false,
+  "training_started": false,
+  "environment": {
+    "python": "3.12.3",
+    "packages": {
+      "numpy": "2.5.4",
+      "Pillow": "13.0.0",
+      "torch": "2.8.0+cu129",
+      "torchvision": "0.23.0+cu129"
+    }
+  },
+  "scope": "Real CUDA allocation and 512x512 matrix multiplication only; no DINO/Qwen weights or task accuracy verified."
+}

@@ -1,0 +1,6 @@
+-r requirements-cpu.txt
+# Install a matched CUDA torch/torchvision pair for the server first.
+# torch 2.6.x + torchvision 0.21.x are the initial compatibility target, not yet server-tested.
+transformers==4.57.1
+accelerate>=1.7,<2
+safetensors>=0.4,<1

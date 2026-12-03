@@ -1,0 +1,14 @@
+{
+  "raw_train": 3931,
+  "raw_test": 916,
+  "unique_train": 2896,
+  "unique_test": 916,
+  "same_retained_paths": true,
+  "all_retained_file_sha256_labels_groups_splits_dimensions_match": true,
+  "retained_images": 3812,
+  "decoded_rgb_hash_differences": 3804,
+  "cause_of_decoder_difference": "unconfirmed; environments differ",
+  "local_manifest_sha256": "3b882a102074c8d4e372af4b9f63372a9f930feb5b2a99634d25c27235ecee3d",
+  "server_manifest_sha256": "4ad0bbd21592ef19ef9a2d61c5b7b35fcd2cd79cee49ddeed146c694b6e6f5c5",
+  "policy": "Never mix pixel-derived IDs/features/manifests across environments. Use one pinned manifest and matching feature/classifier/fullface artifacts."
+}

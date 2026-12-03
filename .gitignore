@@ -1,0 +1,14 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+data/
+runs/
+models/
+.env
+.env.*
+*.pem
+*.key
+.Rhistory
+.DS_Store
+original_file_hashes.json
