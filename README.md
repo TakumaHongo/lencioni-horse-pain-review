@@ -19,7 +19,7 @@
 - A: 凍結DINO ViT-B/8 → 部位別StandardScaler＋SVM → 固定予測と元画像によるQwen説明。
 - B: Qwen3-VL-4B-Instructに画像1枚・対象部位・共通採点基準を与え、分類と説明を生成。
 - C: LoRAは未実装・未学習。説明教師データも未確認です。
-- DINOとQwenの共同学習、HAF全顔への転用は今回の比較に含めません。
+- DINOとQwenの共同学習（痛みの程度・Box・説明を1つの損失で学習）は `train_dino_qwen.py`。[手順](docs/ARCHITECTURE.md#end-to-end-training-train_dino_qwenpy)。A40での初回実行結果も同ページ（精度の根拠にはまだならない）。`--method` で共同学習 / DINOのみ学習→Qwenが説明 / Qwenのみ を切り替えられます。HAF全顔への転用は含めません。
 - 推論スクリプトはオフライン専用です。`prepare_models.py --allow-download` だけが明示的に公式重みを取得します。サーバーへの自動接続・API課金処理はありません。
 
 ## データと確認済みの制約
